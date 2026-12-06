@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-labelledby="title desc">
+<title id="title">Small Life — in development</title><desc id="desc">A simple low-poly neighborhood scene with a pink house, red roof, blue windows, bright green lawn, picket fence and a street.</desc>
+<rect width="960" height="720" fill="#a9c8dc"/>
+<rect y="300" width="960" height="420" fill="#43df43"/>
+<rect y="510" width="960" height="210" fill="#292638"/>
+<path d="M0 510H960" stroke="#f4f0e9" stroke-width="14"/>
+<path d="M60 630h150m80 0h150m80 0h150m80 0h150" stroke="#f4f0e9" stroke-width="16"/>
+<circle cx="785" cy="105" r="52" fill="#ffd66b"/>
+<path d="M245 310L465 115L690 310V530H245Z" fill="#81727e" stroke="#352e4f" stroke-width="12" stroke-linejoin="round"/>
+<path d="M215 315L465 85L720 315L675 335L465 145L260 335Z" fill="#d72d2d" stroke="#352e4f" stroke-width="12" stroke-linejoin="round"/>
+<path d="M420 530V390Q465 345 510 390V530Z" fill="#33251f" stroke="#171725" stroke-width="12"/>
+<circle cx="495" cy="465" r="7" fill="#e9c34e"/>
+<g fill="#1764ad" stroke="#171725" stroke-width="12"><rect x="300" y="350" width="68" height="105"/><rect x="565" y="350" width="68" height="105"/></g>
+<g stroke="#171725" stroke-width="7"><path d="M334 350v105M300 402h68M599 350v105M565 402h68"/></g>
+<path d="M160 525H785" stroke="#d6d7dc" stroke-width="18"/>
+<path d="M130 490V620M160 490V620M190 490V620M220 490V620M250 490V620M280 490V620M310 490V620M340 490V620M370 490V620M400 490V620M430 490V620M460 490V620M490 490V620M520 490V620M550 490V620M580 490V620M610 490V620M640 490V620M670 490V620M700 490V620M730 490V620M760 490V620" stroke="#f3f2f0" stroke-width="10"/>
+<path d="M115 490H780M115 620H780" stroke="#f3f2f0" stroke-width="13"/>
+<path d="M90 445L140 345L190 445Z" fill="#278c32"/><rect x="130" y="440" width="20" height="55" fill="#6c452d"/>
+<text x="480" y="680" text-anchor="middle" fill="#fff" font-family="monospace" font-size="34" font-weight="700" letter-spacing="6">SMALL LIFE</text>
+</svg>
