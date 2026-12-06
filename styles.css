@@ -172,3 +172,17 @@ body{font-size:21px}
 .cms-empty{grid-column:1/-1;padding:30px;background:rgba(255,255,255,.45);border:1px dashed var(--border);color:#81778d;font-size:16px}
 @media(max-width:820px){.cms-news-grid,.cms-devlogs-grid,.cms-game-grid{grid-template-columns:1fr}.cms-news-card{grid-template-columns:1fr}.cms-news-image,.cms-news-placeholder{height:210px;min-height:210px}.cms-devlog-card{grid-template-columns:1fr}.cms-devlog-visual{min-height:220px}.cms-game-card{min-height:280px}}
 @media(max-width:520px){.cms-game-card{grid-template-columns:1fr}.cms-game-visual{min-height:210px;grid-row:1}.cms-game-copy{min-height:245px}.cms-news-copy,.cms-devlog-copy{padding:22px}}
+
+
+/* Refined editorial image layout for news and game cards */
+.cms-news-card{grid-template-columns:1fr;min-height:0}
+.cms-news-image,.cms-news-placeholder{display:block;width:100%;height:auto;min-height:0;aspect-ratio:16/9;object-fit:cover;object-position:center}
+.cms-news-placeholder{display:grid}
+.cms-news-copy{padding:25px 27px 28px}
+.cms-game-visual{min-height:330px;background:linear-gradient(145deg,#b9e8df,#c9d8f4 58%,#e7c9dc)}
+.cms-game-image{object-fit:cover;object-position:center}
+@media(max-width:820px){
+  .cms-news-card{grid-template-columns:1fr}
+  .cms-news-image,.cms-news-placeholder{height:auto;min-height:0;aspect-ratio:16/9}
+  .cms-game-visual{min-height:0;aspect-ratio:1/1;grid-row:1}
+}
