@@ -11,7 +11,7 @@
     document.querySelectorAll('.lang-switch').forEach(b=>{b.textContent=currentLang==='ru'?'EN':'RU';b.setAttribute('aria-label',currentLang==='ru'?'Switch to English':'Переключить на русский');});
     document.title=currentLang==='ru'?'PIXFOX - Studio | Независимая игровая студия':'PIXFOX - Studio | Independent Game Studio';
   };
-  document.querySelectorAll('.lang-switch').forEach(b=>b.addEventListener('click',()=>applyLanguage(currentLang==='ru'?'en':'ru')));
+  document.querySelectorAll('.lang-switch').forEach(b=>b.addEventListener('click',()=>{localStorage.setItem('pixfox-lang',currentLang==='ru'?'en':'ru');location.reload();}));
   applyLanguage(currentLang);
 
   const year = document.getElementById('year');
@@ -73,7 +73,7 @@
       copy.append(make('p', '', (currentLang==='ru'?(post.ruExcerpt||post.excerpt):post.excerpt) || ''));
       if (post.body) {
         const details = make('details', 'cms-news-full');
-        details.append(make('summary', '', 'Read full story'), make('p', '', (currentLang==='ru'?(post.ruBody||post.body):post.body)));
+        details.append(make('summary', '', currentLang==='ru'?'Читать полностью':'Read full story'), make('p', '', (currentLang==='ru'?(post.ruBody||post.body):post.body)));
         copy.append(details);
       }
       card.append(copy); list.append(card);
@@ -94,7 +94,7 @@
       copy.append(make('p', '', post.excerpt || ''));
       if (post.body) {
         const details = make('details', 'cms-news-full');
-        details.append(make('summary', '', 'Read devlog'), make('p', '', post.body));
+        details.append(make('summary', '', currentLang==='ru'?'Читать девлог':'Read devlog'), make('p', '', post.body));
         copy.append(details);
       }
       card.append(visual, copy); list.append(card);
@@ -109,7 +109,7 @@
       const card = make('article', 'cms-game-card');
       const copy = make('div', 'cms-game-copy');
       const label = make('div', 'project-label');
-      label.append(make('span', 'online-dot'), document.createTextNode((game.status || 'PIXFOX GAME').toUpperCase()));
+      label.append(make('span', 'online-dot'), document.createTextNode(((currentLang==='ru'?(game.ruStatus||game.status):(game.status)) || 'PIXFOX GAME').toUpperCase()));
       copy.append(label, make('h3', '', game.title || 'Untitled game'), make('p', '', (currentLang==='ru'?(game.ruDescription||game.description):game.description) || ''));
       if (game.platform) copy.append(make('div', 'cms-game-platform', (currentLang==='ru'?(game.ruPlatform||game.platform):game.platform)));
       const link = safeUrl(game.storeUrl || game.url);
