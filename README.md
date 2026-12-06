@@ -40,7 +40,8 @@ A custom domain you own (e.g. `pixfoxstudio.com`) is preferable in the long term
 - `index.html` — home page, metadata and organization details
 - `styles.css` — branding, animations and responsive layout
 - `script.js` — scroll reveal and navigation behavior
-- `privacy.html` — website privacy policy (not a policy for game apps)
+- `privacy.html` — website privacy policy
+- `small-life-privacy.html` — app-specific privacy policy for Small Life
 - `assets/fox-mark.svg` — studio mark / favicon
 - `assets/og-cover.svg` — sharing cover
 - `sitemap.xml` and `robots.txt` — search engine discovery
