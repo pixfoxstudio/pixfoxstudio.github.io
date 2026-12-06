@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">The beginning of PIXFOX STUDIO LTD</title><desc id="desc">A pixel-art inspired milestone illustration with a calendar dated 4 August 2026 and a small orange star.</desc>
+<rect width="960" height="540" fill="#dcdcfe"/>
+<path d="M0 390H960V540H0Z" fill="#c9c4e7"/>
+<path d="M80 80H880V440H80Z" fill="#f9f8ff" stroke="#352e4f" stroke-width="12"/>
+<path d="M80 80H880V175H80Z" fill="#ff946b" stroke="#352e4f" stroke-width="12"/>
+<path d="M205 45V115M755 45V115" stroke="#352e4f" stroke-width="22" stroke-linecap="square"/>
+<g fill="#352e4f"><rect x="205" y="215" width="90" height="90"/><rect x="330" y="215" width="90" height="90"/><rect x="455" y="215" width="90" height="90"/><rect x="580" y="215" width="90" height="90"/><rect x="705" y="215" width="90" height="90"/></g>
+<g fill="#dcdcfe"><rect x="225" y="235" width="50" height="50"/><rect x="350" y="235" width="50" height="50"/><rect x="475" y="235" width="50" height="50"/><rect x="600" y="235" width="50" height="50"/><rect x="725" y="235" width="50" height="50"/></g>
+<path d="M455 355H545V385H455Z" fill="#ff946b"/><path d="M485 325H515V415H485Z" fill="#ff946b"/>
+<path d="M770 300l22 22-22 22-22-22Z" fill="#ff946b" stroke="#352e4f" stroke-width="8"/>
+<text x="480" y="148" text-anchor="middle" fill="#352e4f" font-family="monospace" font-size="46" font-weight="700" letter-spacing="5">A NEW CHAPTER</text>
+<text x="480" y="485" text-anchor="middle" fill="#352e4f" font-family="monospace" font-size="25" font-weight="700" letter-spacing="4">PIXFOX STUDIO LTD · 04 AUG 2026</text>
+</svg>
