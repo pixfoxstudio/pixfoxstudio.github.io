@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Jersey+10&family=Jersey+15&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&family=Jersey+15&family=Press+Start+2P&family=Jost:wght@400;500;600;700&display=swap');
 :root{--lavender:#dcdcfe;--lavender-light:#ececff;--panel:#f9f8ff;--paper:#fffefd;--deep:#352e4f;--text:#605b76;--subtle:#827d95;--orange:#ff946b;--orange-dark:#df6c55;--peach:#ffc2a7;--border:#b8b6cf;--shadow:#bab5d5;--font:'Jersey 15',monospace;--pixel:'Jersey 10',monospace}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--lavender);color:var(--deep);font-family:var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button,a{-webkit-tap-highlight-color:transparent}a:focus-visible{outline:3px dashed var(--orange-dark);outline-offset:5px}::selection{background:var(--orange);color:var(--deep)}.container{width:min(1180px,calc(100% - 88px));margin:auto}.skip-link{position:absolute;left:12px;top:-60px;padding:12px;background:#fff;z-index:100}.skip-link:focus{top:12px}
 .site-header{height:102px;position:relative;z-index:8;border-bottom:1px solid rgba(97,87,120,.12)}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:100%}.brand{display:flex;align-items:center;gap:11px;font-family:var(--pixel);font-size:28px;line-height:1;font-weight:700;letter-spacing:-.04em;white-space:nowrap}.brand img{width:43px;height:43px;object-fit:contain;image-rendering:pixelated;transition:transform .25s steps(3)}.brand:hover img{transform:rotate(-9deg) translateY(-3px)}.brand-dash{color:var(--orange-dark)}.brand-studio{font-weight:500}.nav-links{display:flex;align-items:center;gap:33px;margin-left:auto;margin-right:28px}.nav-links a{font-size:13px;color:#5a536a;font-weight:700;transition:color .2s}.nav-links a:hover{color:var(--orange-dark)}.nav-cta{font-family:var(--pixel);font-size:17px;font-weight:700;background:#f8f7ff;border:2px solid var(--deep);box-shadow:4px 4px 0 var(--deep);padding:11px 17px;white-space:nowrap;transition:transform .18s,box-shadow .18s}.nav-cta:hover{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--deep)}.nav-cta span{color:var(--orange-dark);padding-left:10px}
@@ -256,4 +256,61 @@ img,svg,video{max-width:100%}
   .lang-switch{min-width:31px;padding:5px}
   .hero h1{font-size:33px}
   .section-title{font-size:30px}
+}
+
+
+/* Russian typography: Cyrillic pixel headings + readable body copy */
+html[lang="ru"] body{font-family:'Jost',sans-serif}
+html[lang="ru"] h1,
+html[lang="ru"] h2,
+html[lang="ru"] h3,
+html[lang="ru"] h4,
+html[lang="ru"] .brand,
+html[lang="ru"] .nav-cta,
+html[lang="ru"] .pixel-btn,
+html[lang="ru"] .text-link,
+html[lang="ru"] .eyebrow,
+html[lang="ru"] .section-kicker,
+html[lang="ru"] .number-chip,
+html[lang="ru"] .feature-top,
+html[lang="ru"] .project-label,
+html[lang="ru"] .project-id,
+html[lang="ru"] .contact-card-title,
+html[lang="ru"] .contact-item>span,
+html[lang="ru"] .contact-card-foot,
+html[lang="ru"] .back-to-top,
+html[lang="ru"] .lang-switch,
+html[lang="ru"] .cms-news-meta,
+html[lang="ru"] .cms-news-copy h3,
+html[lang="ru"] .cms-devlog-copy h3,
+html[lang="ru"] .cms-game-copy h3,
+html[lang="ru"] .cms-game-platform,
+html[lang="ru"] .cms-game-link,
+html[lang="ru"] .cms-news-full summary{
+  font-family:'Press Start 2P',monospace;
+}
+html[lang="ru"] .hero-lead,
+html[lang="ru"] .about-text,
+html[lang="ru"] .feature-card p,
+html[lang="ru"] .project-copy p,
+html[lang="ru"] .cms-news-copy>p,
+html[lang="ru"] .cms-devlog-copy>p,
+html[lang="ru"] .cms-game-copy>p,
+html[lang="ru"] .contact-copy p,
+html[lang="ru"] .legal-text,
+html[lang="ru"] .footer-bottom,
+html[lang="ru"] .company-legal{
+  font-family:'Jost',sans-serif;
+}
+html[lang="ru"] .hero h1{font-size:clamp(25px,5vw,54px);line-height:1.55}
+html[lang="ru"] .section-title{font-size:clamp(19px,3.8vw,40px);line-height:1.65}
+html[lang="ru"] .cms-news-copy h3,
+html[lang="ru"] .cms-devlog-copy h3,
+html[lang="ru"] .cms-game-copy h3{font-size:clamp(15px,2.2vw,22px);line-height:1.7}
+@media(max-width:560px){
+ html[lang="ru"] .hero h1{font-size:clamp(18px,5.1vw,27px);line-height:1.7}
+ html[lang="ru"] .section-title{font-size:clamp(16px,4.6vw,23px);line-height:1.7}
+ html[lang="ru"] .cms-news-copy h3,
+ html[lang="ru"] .cms-devlog-copy h3,
+ html[lang="ru"] .cms-game-copy h3{font-size:clamp(14px,4vw,18px)}
 }
