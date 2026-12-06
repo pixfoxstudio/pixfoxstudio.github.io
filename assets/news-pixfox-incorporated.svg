@@ -1,14 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
-<title id="title">The beginning of PIXFOX STUDIO LTD</title><desc id="desc">A pixel-art inspired milestone illustration with a calendar dated 4 August 2026 and a small orange star.</desc>
-<rect width="960" height="540" fill="#dcdcfe"/>
-<path d="M0 390H960V540H0Z" fill="#c9c4e7"/>
-<path d="M80 80H880V440H80Z" fill="#f9f8ff" stroke="#352e4f" stroke-width="12"/>
-<path d="M80 80H880V175H80Z" fill="#ff946b" stroke="#352e4f" stroke-width="12"/>
-<path d="M205 45V115M755 45V115" stroke="#352e4f" stroke-width="22" stroke-linecap="square"/>
-<g fill="#352e4f"><rect x="205" y="215" width="90" height="90"/><rect x="330" y="215" width="90" height="90"/><rect x="455" y="215" width="90" height="90"/><rect x="580" y="215" width="90" height="90"/><rect x="705" y="215" width="90" height="90"/></g>
-<g fill="#dcdcfe"><rect x="225" y="235" width="50" height="50"/><rect x="350" y="235" width="50" height="50"/><rect x="475" y="235" width="50" height="50"/><rect x="600" y="235" width="50" height="50"/><rect x="725" y="235" width="50" height="50"/></g>
-<path d="M455 355H545V385H455Z" fill="#ff946b"/><path d="M485 325H515V415H485Z" fill="#ff946b"/>
-<path d="M770 300l22 22-22 22-22-22Z" fill="#ff946b" stroke="#352e4f" stroke-width="8"/>
-<text x="480" y="148" text-anchor="middle" fill="#352e4f" font-family="monospace" font-size="46" font-weight="700" letter-spacing="5">A NEW CHAPTER</text>
-<text x="480" y="485" text-anchor="middle" fill="#352e4f" font-family="monospace" font-size="25" font-weight="700" letter-spacing="4">PIXFOX STUDIO LTD · 04 AUG 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">PIXFOX STUDIO LTD — A new chapter</title>
+<desc id="desc">An editorial celebration of the studio's incorporation on 4 August 2026, with a dimensional milestone card in PIXFOX's lavender and coral palette.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#29243f"/><stop offset=".55" stop-color="#51466e"/><stop offset="1" stop-color="#786b91"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#ffbf9d" stop-opacity=".5"/><stop offset="1" stop-color="#ffbf9d" stop-opacity="0"/></radialGradient>
+  <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#eeeafd"/></linearGradient>
+  <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb28e"/><stop offset="1" stop-color="#ec795f"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#171329" flood-opacity=".35"/></filter>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#fff" opacity=".16"/></pattern>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="980" cy="120" r="390" fill="url(#glow)"/>
+<circle cx="1050" cy="340" r="255" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
+<circle cx="1050" cy="340" r="315" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="2" stroke-dasharray="3 14"/>
+<rect width="1200" height="675" fill="url(#dots)"/>
+<path d="M0 575C220 500 360 620 570 560s410-80 630 8v107H0Z" fill="#201d35" opacity=".2"/>
+<!-- left editorial label -->
+<g transform="translate(82 82)">
+  <rect width="54" height="54" rx="14" fill="#ff9a76"/>
+  <path d="M13 34 27 13l14 21-14-7Z" fill="#352e4f"/>
+  <path d="M27 27 40 42 27 38 14 42Z" fill="#fff0d9"/>
+  <text x="76" y="23" fill="#fff" font-family="Jersey 15, Trebuchet MS, sans-serif" font-size="24" letter-spacing="3">PIXFOX / STUDIO</text>
+  <text x="76" y="49" fill="#d5cde6" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">AN INDEPENDENT GAME STUDIO</text>
+</g>
+<g transform="translate(82 260)">
+  <text fill="#ffb18e" font-family="Jersey 15, Trebuchet MS, sans-serif" font-size="22" letter-spacing="5">THE STORY STARTS HERE</text>
+  <text y="83" fill="#fffaf5" font-family="Jersey 15, Trebuchet MS, sans-serif" font-size="76">A NEW</text>
+  <text y="161" fill="#fffaf5" font-family="Jersey 15, Trebuchet MS, sans-serif" font-size="76">CHAPTER.</text>
+  <path d="M0 196H300" stroke="#ffab88" stroke-width="4"/>
+  <text y="237" fill="#ddd5e9" font-family="Arial, sans-serif" font-size="19">Officially incorporated</text>
+  <text y="267" fill="#ddd5e9" font-family="Arial, sans-serif" font-size="19">in England and Wales.</text>
+</g>
+<!-- dimensional milestone card -->
+<g filter="url(#shadow)" transform="translate(555 104) rotate(3 270 230)">
+  <rect x="14" y="17" width="520" height="445" rx="28" fill="#24203a" opacity=".32"/>
+  <rect width="520" height="445" rx="28" fill="url(#paper)"/>
+  <path d="M0 28Q0 0 28 0H492Q520 0 520 28V102H0Z" fill="#ffad89"/>
+  <path d="M0 102H520" stroke="#d98b76" stroke-width="2" opacity=".55"/>
+  <text x="38" y="61" fill="#45334e" font-family="Jersey 15, Trebuchet MS, sans-serif" font-size="28" letter-spacing="3">MILESTONE 01</text>
+  <g transform="translate(414 30)">
+    <circle cx="30" cy="20" r="20" fill="#fff0df" opacity=".9"/>
+    <path d="M21 20l6 6 13-15" fill="none" stroke="#9e594e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="42" y="230" fill="#3c3454" font-family="Jersey 15, Trebuchet MS, sans-serif" font-size="156">04</text>
+  <text x="300" y="210" fill="#df765f" font-family="Jersey 15, Trebuchet MS, sans-serif" font-size="64">AUG</text>
+  <text x="45" y="307" fill="#777086" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">TUESDAY · 2026</text>
+  <path d="M42 337H478" stroke="#d8d1e4" stroke-width="2"/>
+  <text x="42" y="389" fill="#463c5b" font-family="Jersey 15, Trebuchet MS, sans-serif" font-size="39" letter-spacing="1">PIXFOX STUDIO LTD</text>
+  <text x="44" y="418" fill="#8a8298" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">ENGLAND &amp; WALES</text>
+  <path d="M460 337v75" stroke="#e9a18b" stroke-width="3" stroke-dasharray="5 7"/>
+</g>
+<!-- small floating accents -->
+<g fill="#ffc59e"><path d="M1080 505l10 23 23 10-23 10-10 23-10-23-23-10 23-10Z"/><circle cx="455" cy="150" r="6"/><circle cx="492" cy="180" r="3"/></g>
+<g fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3"><path d="M1050 90v42m-21-21h42"/><path d="M485 470v26m-13-13h26"/></g>
+<text x="82" y="625" fill="#d4cce4" font-family="Arial, sans-serif" font-size="14" letter-spacing="4">A SMALL STUDIO. A REAL BEGINNING.</text>
 </svg>
