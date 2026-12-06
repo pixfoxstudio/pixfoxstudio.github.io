@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Small Life — home</title>
+<desc id="desc">A cheerful simple little house with a single-color cream facade, coral roof, blue windows and a green garden.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c9eaf0"/><stop offset="1" stop-color="#eaf0df"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<circle cx="970" cy="125" r="52" fill="#ffe5a0"/>
+<g fill="#fff" opacity=".82">
+ <path d="M140 165q16-38 55-24 23-35 62-13 37-1 44 37H140Z"/>
+ <path d="M810 210q12-29 44-17 18-28 51-8 29-1 35 25H810Z"/>
+</g>
+<path d="M0 430q190-75 390-12t410-5q210-65 400 8v254H0Z" fill="#a8d1a2"/>
+<path d="M0 525q220-50 430 13t430-6q190-45 340-5v148H0Z" fill="#80b98a"/>
+
+<!-- Path -->
+<path d="M500 675 550 505h100l50 170Z" fill="#e9ddc7"/>
+<path d="M558 675 580 507h40l24 168Z" fill="#f4ead8"/>
+
+<!-- House -->
+<g stroke="#594f5a" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+ <!-- One solid roof silhouette -->
+ <path d="M330 355 600 170 870 355 840 390 600 230 360 390Z" fill="#e98270"/>
+ <!-- One single flat facade; no split panels, seams or shading -->
+ <path d="M390 355H810V535H390Z" fill="#f5e4c6"/>
+ <!-- Door -->
+ <rect x="548" y="410" width="104" height="125" rx="4" fill="#7893a2"/>
+ <circle cx="632" cy="474" r="6" fill="#ffdf91" stroke="none"/>
+ <!-- Two matching windows -->
+ <g fill="#86cbd6">
+  <rect x="425" y="390" width="86" height="72" rx="3"/>
+  <rect x="689" y="390" width="86" height="72" rx="3"/>
+ </g>
+ <g fill="none" stroke="#f7f4e9" stroke-width="6">
+  <path d="M468 394v64m-39-32h78"/>
+  <path d="M732 394v64m-39-32h78"/>
+ </g>
+ <g fill="#c99573" stroke-width="6">
+  <path d="M416 468h104v12H416Z"/>
+  <path d="M680 468h104v12H680Z"/>
+ </g>
+ <path d="M530 535h140" fill="none" stroke-width="9"/>
+</g>
+
+<!-- Garden shrubs and flowers -->
+<g fill="#5e9d72">
+ <ellipse cx="300" cy="540" rx="48" ry="19"/>
+ <ellipse cx="340" cy="530" rx="33" ry="16"/>
+ <ellipse cx="860" cy="540" rx="48" ry="19"/>
+ <ellipse cx="820" cy="530" rx="33" ry="16"/>
+</g>
+<g stroke="#4f8e69" stroke-width="7" stroke-linecap="round" fill="none">
+ <path d="M245 535v-65m0 29-20-17m20 30 20-17"/>
+ <path d="M955 535v-65m0 29-20-17m20 30 20-17"/>
+</g>
+<g>
+ <circle cx="245" cy="462" r="11" fill="#f19c97"/><circle cx="225" cy="482" r="8" fill="#ffe2a1"/><circle cx="265" cy="495" r="8" fill="#fff0d4"/>
+ <circle cx="955" cy="462" r="11" fill="#f19c97"/><circle cx="935" cy="482" r="8" fill="#ffe2a1"/><circle cx="975" cy="495" r="8" fill="#fff0d4"/>
+</g>
+<g fill="#f4ead8">
+ <ellipse cx="600" cy="565" rx="28" ry="9"/>
+ <ellipse cx="600" cy="608" rx="38" ry="11"/>
+ <ellipse cx="600" cy="652" rx="47" ry="13"/>
+</g>
+<g fill="#fff8e9">
+ <path d="m275 245 8 18 18 8-18 8-8 18-8-18-18-8 18-8Z"/>
+ <path d="m910 295 6 14 14 6-14 6-6 14-6-14-14-6 14-6Z"/>
+</g>
+</svg>
