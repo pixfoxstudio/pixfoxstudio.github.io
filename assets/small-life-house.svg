@@ -1,102 +1,82 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
-<title id="title">Small Life — a place to call home</title>
-<desc id="desc">A clean geometric illustration of a cheerful little home in a quiet green neighborhood.</desc>
+<title id="title">Small Life — home</title>
+<desc id="desc">A simple front-facing little house with a coral roof, warm cream walls, blue windows and a green garden.</desc>
 <defs>
   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#c5e8ed"/>
-    <stop offset="1" stop-color="#edf0dc"/>
-  </linearGradient>
-  <linearGradient id="front" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#fff0d3"/>
-    <stop offset="1" stop-color="#f0d4ad"/>
+    <stop stop-color="#c6e8ed"/>
+    <stop offset="1" stop-color="#eaf0dc"/>
   </linearGradient>
 </defs>
-
-<!-- Background -->
 <rect width="1200" height="675" fill="url(#sky)"/>
-<circle cx="950" cy="122" r="52" fill="#ffe4a0"/>
-<g fill="#fff" opacity=".78">
-  <path d="M170 160c10-27 40-35 63-19 18-34 66-34 84 1 31-4 52 13 55 37H170Z"/>
-  <path d="M780 220c9-22 34-28 53-15 15-27 52-27 67 1 25-3 42 10 45 30H780Z"/>
+<circle cx="960" cy="115" r="52" fill="#ffe5a1"/>
+<g fill="#fff" opacity=".8">
+  <path d="M150 170q18-42 62-24 26-38 70-12 40-3 47 36H150Z"/>
+  <path d="M790 205q14-32 48-18 20-30 55-8 32-1 39 26H790Z"/>
+</g>
+<path d="M0 440q220-85 430-14t390 0q210-75 380-5v254H0Z" fill="#a9d2a7"/>
+<path d="M0 530q210-52 430 10t430-4q190-48 340-8v147H0Z" fill="#7fb98a"/>
+
+<!-- Path -->
+<path d="M500 675 548 510h104l48 165Z" fill="#e8dcc5"/>
+<path d="M555 675 580 512h40l25 163Z" fill="#f3ead8"/>
+
+<!-- House, deliberately flat and symmetrical -->
+<g stroke="#594f5a" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+  <!-- One uninterrupted roof shape -->
+  <path d="M330 355 600 165 870 355Z" fill="#df796b"/>
+  <path d="M365 347 600 188 835 347" fill="none" stroke="#f49a7e" stroke-width="12" opacity=".75"/>
+
+  <!-- One uninterrupted wall plane: no split face or darker half -->
+  <rect x="390" y="350" width="420" height="190" rx="3" fill="#f4dfbd"/>
+
+  <!-- Door -->
+  <rect x="548" y="410" width="104" height="130" rx="4" fill="#718a9a"/>
+  <path d="M600 414v122" fill="none" stroke="#a9c0c6" stroke-width="5"/>
+  <circle cx="635" cy="477" r="6" fill="#ffdf91" stroke="none"/>
+
+  <!-- Matching windows -->
+  <g fill="#83c9d5">
+    <rect x="425" y="390" width="86" height="76" rx="3"/>
+    <rect x="689" y="390" width="86" height="76" rx="3"/>
+  </g>
+  <g fill="none" stroke="#f5f2e7" stroke-width="6">
+    <path d="M468 394v68m-39-34h78"/>
+    <path d="M732 394v68m-39-34h78"/>
+  </g>
+  <g fill="#d2a17a" stroke-width="6">
+    <path d="M417 472h102v12H417Z"/>
+    <path d="M681 472h102v12H681Z"/>
+  </g>
+  <!-- Roof trim -->
+  <path d="M319 357h562" fill="none" stroke="#594f5a" stroke-width="12"/>
 </g>
 
-<!-- Rolling landscape -->
-<path d="M0 430c160-74 292-55 438-8 150 48 264 25 392-19 139-48 247-35 370 10v262H0Z" fill="#a9d2a7"/>
-<path d="M0 505c166-55 300-31 447 18 153 50 284 15 414-25 127-39 235-25 339 10v167H0Z" fill="#83bd8f"/>
-<path d="M0 594c190-32 335-15 492 18 194 40 395-26 708-4v67H0Z" fill="#6ba77d"/>
-
-<!-- A simple path leading to the door -->
-<path d="M515 675 555 486h104l73 189Z" fill="#e8d8bc"/>
-<path d="M560 675 581 490h45l35 185Z" fill="#f3e7d2"/>
-
-<!-- House: crisp flat geometry, no cast-shadow filter -->
-<g stroke="#554d59" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
-  <!-- chimney -->
-  <path d="M742 233h61v120h-61Z" fill="#d97867"/>
-  <path d="M742 233h61l-11 17h-50Z" fill="#f09a7d" stroke-width="7"/>
-
-  <!-- roof -->
-  <path d="M332 365 590 184 854 365 820 402 590 245 369 402Z" fill="#df7869"/>
-  <path d="M590 184 854 365 820 402 590 245Z" fill="#b9575d" stroke-width="8"/>
-  <path d="M332 365 590 184 590 245 369 402Z" fill="#f39a7d" stroke-width="7"/>
-
-  <!-- walls -->
-  <path d="M393 365 590 244 788 365v160H393Z" fill="url(#front)"/>
-  <path d="M590 244 788 365v160H590Z" fill="#dfbd98" stroke-width="8"/>
-  <path d="M393 365 590 244v281H393Z" fill="#fff3dc" stroke-width="7"/>
-
-  <!-- front door -->
-  <path d="M548 397h83v128h-83Z" fill="#6f8796" stroke-width="8"/>
-  <path d="M548 397h41v128h-41Z" fill="#8fa9b3" stroke="none"/>
-  <circle cx="615" cy="462" r="5" fill="#f9d77f" stroke="none"/>
-
-  <!-- windows -->
-  <g fill="#83c7d2" stroke-width="8">
-    <path d="M425 385h82v72h-82Z"/>
-    <path d="M673 385h82v72h-82Z"/>
-  </g>
-  <g fill="none" stroke="#f4f4e8" stroke-width="6">
-    <path d="M466 388v66m-38-33h76"/>
-    <path d="M714 388v66m-38-33h76"/>
-  </g>
-  <g fill="#c68e69" stroke-width="6">
-    <path d="M416 464h100l-8 14h-84Z"/>
-    <path d="M664 464h100l-8 14h-84Z"/>
-  </g>
-  <!-- doorstep -->
-  <path d="M530 525h119l18 19H512Z" fill="#d2ad89" stroke-width="7"/>
+<!-- Simple garden details -->
+<g fill="#5b9b70">
+  <ellipse cx="300" cy="535" rx="48" ry="20"/>
+  <ellipse cx="345" cy="526" rx="34" ry="17"/>
+  <ellipse cx="855" cy="535" rx="48" ry="20"/>
+  <ellipse cx="810" cy="526" rx="34" ry="17"/>
 </g>
-
-<!-- Landscaping kept separate from the house silhouette -->
+<g stroke="#4d8c68" stroke-width="7" stroke-linecap="round" fill="none">
+  <path d="M250 535v-66m0 30-20-17m20 30 20-17"/>
+  <path d="M950 535v-66m0 30-20-17m20 30 20-17"/>
+</g>
 <g>
-  <path d="M214 510v-73m0 43-25-20m25 33 25-22" fill="none" stroke="#4d8c68" stroke-width="8" stroke-linecap="round"/>
-  <circle cx="214" cy="425" r="13" fill="#f3a09a"/>
-  <circle cx="187" cy="457" r="10" fill="#ffe2a0"/>
-  <circle cx="241" cy="470" r="10" fill="#fff0d4"/>
-
-  <path d="M984 520v-80m0 48-26-21m26 34 27-24" fill="none" stroke="#4d8c68" stroke-width="8" stroke-linecap="round"/>
-  <circle cx="984" cy="428" r="13" fill="#f3a09a"/>
-  <circle cx="956" cy="461" r="10" fill="#ffe2a0"/>
-  <circle cx="1012" cy="474" r="10" fill="#fff0d4"/>
-
-  <g fill="#5c9b70">
-    <ellipse cx="294" cy="526" rx="43" ry="19"/>
-    <ellipse cx="330" cy="516" rx="34" ry="17"/>
-    <ellipse cx="875" cy="530" rx="44" ry="19"/>
-    <ellipse cx="840" cy="519" rx="33" ry="17"/>
-  </g>
+  <circle cx="250" cy="461" r="11" fill="#f39e99"/>
+  <circle cx="230" cy="480" r="8" fill="#ffe1a0"/>
+  <circle cx="270" cy="495" r="8" fill="#fff1d6"/>
+  <circle cx="950" cy="461" r="11" fill="#f39e99"/>
+  <circle cx="930" cy="480" r="8" fill="#ffe1a0"/>
+  <circle cx="970" cy="495" r="8" fill="#fff1d6"/>
 </g>
-
-<!-- Small stepping stones -->
-<g fill="#f2e7d3" opacity=".95">
-  <ellipse cx="611" cy="566" rx="30" ry="9"/>
-  <ellipse cx="608" cy="604" rx="39" ry="11"/>
-  <ellipse cx="604" cy="648" rx="49" ry="13"/>
+<g fill="#f2e7d3">
+  <ellipse cx="600" cy="563" rx="29" ry="9"/>
+  <ellipse cx="600" cy="603" rx="37" ry="11"/>
+  <ellipse cx="600" cy="648" rx="46" ry="13"/>
 </g>
-
-<!-- Tiny graphic accents -->
 <g fill="#fff8e9">
-  <path d="m274 247 8 18 18 8-18 8-8 18-8-18-18-8 18-8Z"/>
-  <path d="m918 315 6 14 14 6-14 6-6 14-6-14-14-6 14-6Z"/>
+  <path d="m275 240 8 18 18 8-18 8-8 18-8-18-18-8 18-8Z"/>
+  <path d="m910 285 6 14 14 6-14 6-6 14-6-14-14-6 14-6Z"/>
 </g>
 </svg>
