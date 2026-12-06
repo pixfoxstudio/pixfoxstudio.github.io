@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Small Life — home</title>
+<desc id="desc">A cheerful stylized low-poly little house in a green neighborhood, with a path, trees and a bright sky.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#b9e5ed"/><stop offset="1" stop-color="#e4f0dc"/></linearGradient>
+ <linearGradient id="roof" x2="1" y2="1"><stop stop-color="#ed806d"/><stop offset="1" stop-color="#b94e57"/></linearGradient>
+ <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#fff0d4"/><stop offset="1" stop-color="#e7c9a4"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#3d5960" flood-opacity=".22"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/>
+<circle cx="950" cy="125" r="58" fill="#ffe5a0"/>
+<g fill="#fff" opacity=".8"><path d="M170 160q10-38 49-30 20-40 62-18 25-35 62-8 39 2 43 40H170Z"/><path d="M760 215q9-29 40-23 17-31 50-14 20-27 50-5 30 1 34 31H760Z"/></g>
+<path d="M0 420q190-90 385-18t390-2q220-90 425-5v280H0Z" fill="#9ccba9"/>
+<path d="M0 500q210-80 420-10t420-5q190-65 360-10v200H0Z" fill="#75b58c"/>
+<path d="M0 585q250-55 480-5t720-18v113H0Z" fill="#5f9e79"/>
+<!-- distant trees -->
+<g opacity=".8"><path d="M145 430v-95h20v95" fill="#8a654e"/><circle cx="155" cy="320" r="53" fill="#6da985"/><circle cx="119" cy="343" r="35" fill="#80bc91"/><circle cx="190" cy="350" r="33" fill="#5e9d7d"/>
+<path d="M1010 430v-110h22v110" fill="#8a654e"/><circle cx="1020" cy="300" r="60" fill="#6da985"/><circle cx="978" cy="330" r="37" fill="#80bc91"/><circle cx="1065" cy="337" r="38" fill="#5e9d7d"/></g>
+<!-- house shadow and path -->
+<ellipse cx="604" cy="535" rx="270" ry="48" fill="#426d62" opacity=".23"/>
+<path d="M560 480h105l82 195H474Z" fill="#e8d8bd" opacity=".95"/>
+<path d="M560 480h53l-15 195h-80Z" fill="#f5e8d3" opacity=".8"/>
+<!-- house -->
+<g filter="url(#shadow)">
+ <!-- chimney -->
+ <path d="M738 230h63v130h-63Z" fill="#c66d61" stroke="#624e54" stroke-width="8"/>
+ <path d="M738 230h63l-15 18h-48Z" fill="#e9957b"/>
+ <!-- roof -->
+ <path d="M350 350 590 190 843 350 813 390 590 252 380 390Z" fill="url(#roof)" stroke="#624e54" stroke-width="10" stroke-linejoin="round"/>
+ <path d="M590 190 843 350 813 390 590 252Z" fill="#a94754" opacity=".55"/>
+ <path d="M350 350 590 190 590 252 380 390Z" fill="#ffad87" opacity=".4"/>
+ <!-- walls -->
+ <path d="M405 354 590 244 790 354V510H405Z" fill="url(#wall)" stroke="#624e54" stroke-width="9" stroke-linejoin="round"/>
+ <path d="M590 244 790 354V510H590Z" fill="#d9b78f" opacity=".68"/>
+ <path d="M405 354 590 244V510H405Z" fill="#fff2d9" opacity=".5"/>
+ <!-- door -->
+ <path d="M552 393h82v117h-82Z" fill="#6e8292" stroke="#624e54" stroke-width="8"/>
+ <path d="M552 393h41v117h-41Z" fill="#829aab"/>
+ <circle cx="617" cy="455" r="5" fill="#f6d78e"/>
+ <!-- windows -->
+ <g stroke="#624e54" stroke-width="8">
+  <path d="M444 380h68v67h-68Z" fill="#82c5d0"/><path d="M478 380v67m-34-34h68" fill="none"/>
+  <path d="M665 380h83v67h-83Z" fill="#82c5d0"/><path d="M706 380v67m-41-34h83" fill="none"/>
+ </g>
+ <path d="M438 454h80l-8 13h-64Z" fill="#c78e69" stroke="#624e54" stroke-width="6"/>
+ <path d="M658 454h97l-8 13h-81Z" fill="#c78e69" stroke="#624e54" stroke-width="6"/>
+ <!-- little porch step -->
+ <path d="M535 510h116l22 18H514Z" fill="#d7b58f" stroke="#624e54" stroke-width="7" stroke-linejoin="round"/>
+</g>
+<!-- flowers and small shrubs -->
+<g><path d="M300 520v-38m0 22-18-14m18 24 17-15" stroke="#4d8968" stroke-width="7" stroke-linecap="round"/><circle cx="300" cy="477" r="11" fill="#f3a5a0"/><circle cx="280" cy="488" r="8" fill="#ffe19b"/><circle cx="318" cy="494" r="8" fill="#fff0d0"/>
+<path d="M895 530v-40m0 23-17-13m17 24 17-15" stroke="#4d8968" stroke-width="7" stroke-linecap="round"/><circle cx="895" cy="482" r="11" fill="#f3a5a0"/><circle cx="877" cy="494" r="8" fill="#ffe19b"/><circle cx="913" cy="502" r="8" fill="#fff0d0"/>
+<g fill="#4f966d"><ellipse cx="350" cy="523" rx="33" ry="17"/><ellipse cx="376" cy="516" rx="27" ry="15"/><ellipse cx="850" cy="524" rx="34" ry="17"/><ellipse cx="823" cy="516" rx="27" ry="15"/></g></g>
+<!-- stepping stones -->
+<g fill="#d7c7ad" opacity=".95"><ellipse cx="594" cy="552" rx="32" ry="11"/><ellipse cx="593" cy="590" rx="39" ry="12"/><ellipse cx="591" cy="634" rx="48" ry="13"/></g>
+<g fill="#fff8e6"><path d="m275 240 8 19 19 8-19 8-8 19-8-19-19-8 19-8Z"/><path d="m920 380 6 14 14 6-14 6-6 14-6-14-14-6 14-6Z"/></g>
+</svg>
